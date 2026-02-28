@@ -1,0 +1,10 @@
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^page/([a-zA-Z0-9_-]+)$ page.php?slug=$1 [L,QSA]
+RewriteRule ^blog$ blog.php [L,QSA]
+RewriteRule ^blog/([a-zA-Z0-9_-]+)$ post.php?slug=$1 [L,QSA]
+
+RewriteRule ^admin/?$ admin/dashboard.php [L,QSA]

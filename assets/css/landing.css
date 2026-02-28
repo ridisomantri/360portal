@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.landing-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    background: #f3f4f6;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.card {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    border-radius: 1rem;
+    overflow: hidden;
+    min-height: 220px;
+    color: #ffffff;
+    display: flex;
+    transition: transform 200ms ease;
+    will-change: transform;
+}
+
+.card:hover,
+.card:focus-within {
+    transform: scale(1.05);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card {
+        transition: none;
+    }
+}
+
+.card-overlay {
+    position: relative;
+    z-index: 1;
+    padding: 1.5rem;
+    background: linear-gradient(135deg, rgba(15, 23, 42, 0.88), rgba(30, 64, 175, 0.7));
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+}
+
+.card h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.4rem;
+}
+
+.card p {
+    margin: 0 0 1.25rem;
+    font-size: 0.95rem;
+}
+
+.card-button {
+    align-self: flex-start;
+    padding: 0.6rem 1.2rem;
+    border-radius: 999px;
+    background: #f97316;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.card-button:hover {
+    filter: brightness(0.9);
+}
